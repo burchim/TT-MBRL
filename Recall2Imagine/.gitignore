@@ -1,0 +1,9 @@
+.pytest_cache
+dist
+scripts/*
+__pycache__/
+*.py[codi]
+*.egg-info
+MUJOCO_LOG.TXT
+;
+my_log_dir/

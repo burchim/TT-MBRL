@@ -1,0 +1,17 @@
+# PyTorch
+torch==2.6.0
+torchvision==0.21.0
+
+# RL
+gym==0.19.0
+memory-maze==1.0.3
+
+# Numpy
+numpy==1.23.5
+
+# Other
+tqdm
+wandb
+av
+tensorboard
+
